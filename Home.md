@@ -19,4 +19,4 @@ EOS / Unsupported         |
 * [[1.0.0|Changelog 1.0.0]]
 * [[1.1.0|Changelog 1.1.0]]
 * [[1.1.1|Changelog 1.1.1]]
-* [[2.0.0|Changelog 2.0.0]]
+* [[2.0.0|Changelog 2.0.0]] (Not Released)
