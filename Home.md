@@ -4,8 +4,8 @@ This is a Minecraft Forge mod.
 It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mumble-integration).
 
 ## Versions
-* [[1.X.X]]
-* [[2.X.X]]
+* [[1.X.X]] (Current)
+* [[2.X.X]] (Future)
 
 ## Support
 Support Level             | Minecraft Versions
