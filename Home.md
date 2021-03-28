@@ -5,7 +5,7 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mum
 
 ## Versions
 * (Current) [[1.X.X]]
-* (Future) [[2.X.X]]  
+* (Future) [[2.X.X]]
 
 ## Support
 Support Level             | Minecraft Versions
