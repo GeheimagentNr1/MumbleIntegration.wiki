@@ -5,3 +5,4 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mum
 
 ## Versions
 * [[1.X.X]]
+* [[2.X.X]]
