@@ -1,0 +1,6 @@
+- IMPORTANT: Changed COMMON config to CLIENT config
+- Updated mod metadata
+- Added auto-connect log messages
+  - Fixed HeadlessException on auto-connect
+  - Added error messages, if auto-connect is not possible
+- Fixed NullPointerException on client tick, NullPointerException are now ignored and only logged. Logged NullPointerException in the first seconds during connecting to a world, can be ignored.
