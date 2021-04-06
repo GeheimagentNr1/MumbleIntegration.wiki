@@ -3,4 +3,4 @@
 - Added auto-connect log messages
   - Fixed HeadlessException on auto-connect
   - Added error messages, if auto-connect is not possible
-- Fixed NullPointerException on client tick, NullPointerException are now ignored and only logged. Logged NullPointerException in the first few seconds while connecting to a world can be ignored.
+- Fixed NullPointerException on client tick: NullPointerException are now ignored and only logged. Logged NullPointerException in the first few seconds while connecting to a world can be ignored.
