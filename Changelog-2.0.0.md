@@ -1,4 +1,4 @@
-- IMPORTANT: Changed COMMON config to CLIENT config
+- IMPORTANT: Changed COMMON config to CLIENT config, the name changed from "mumbleintegration.toml" to "mumbleintegration-client.toml"
 - Updated mod metadata
 - Added auto-connect log messages
   - Fixed HeadlessException on auto-connect
