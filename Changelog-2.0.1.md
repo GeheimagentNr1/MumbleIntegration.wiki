@@ -1,0 +1,1 @@
+- Fixed Linking/Shared memory were enabled even if the mumble integration was not active
