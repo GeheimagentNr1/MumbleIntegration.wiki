@@ -20,3 +20,4 @@ End of Support            | 1.14.X-1.15.X, 1.16.1-1.16.4
 * [[1.1.0|Changelog 1.1.0]]
 * [[1.1.1|Changelog 1.1.1]]
 * [[2.0.0|Changelog 2.0.0]]
+* [[2.0.1|Changelog 2.0.1]]
