@@ -1,7 +1,7 @@
 Welcome to the Mumble Integration wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mumble-integration).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mumble-integration) and [Modrinth](https://modrinth.com/mod/mumble-integration).  
 
 ## Versions
 * [[1.X.X]]
