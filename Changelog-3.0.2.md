@@ -1,0 +1,6 @@
+- Add compatibility for minecraft version 1.21.11
+- Add compatibility for minecraft version 26.1, 26.1.1, 26.1.2
+- Add compatibility for minecraft version 26.2, 26.3
+- Fix config screen settings not being saved to the config file (they were lost on restart)
+- Fix Auto Connect and dimension channel switching opening the web browser instead of Mumble on Windows
+- Fix the config screen crashing / showing invisible labels on Minecraft 1.21.6 - 1.21.10 (Minecraft 1.21.1 - 1.21.10 only)
